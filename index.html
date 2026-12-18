@@ -1,9 +1,17 @@
+
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body>
-<img src="https://www.counter12.com/img-4C1yZDwB2z455YA9-15.gif">
+<body style="margin:0">
+<img id="counter" alt="Forum views">
+<script>
+  const counter = document.getElementById("counter");
+  counter.src =
+    "https://www.counter12.com/img-4C1yZDwB2z455YA9-15.gif?t=" +
+    Date.now();
+</script>
 </body>
 </html>
